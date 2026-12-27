@@ -1,0 +1,5 @@
+{
+  "name": "@algoverse/backend",
+  "private": true,
+  "type": "module"
+}

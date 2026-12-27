@@ -1,0 +1,9 @@
+{
+  "name": "AlgoVerse",
+  "short_name": "AlgoVerse",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#060811",
+  "background_color": "#060811",
+  "icons": [{ "src": "/mark.svg", "type": "image/svg+xml", "sizes": "any" }]
+}

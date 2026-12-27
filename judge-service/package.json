@@ -1,0 +1,5 @@
+{
+  "name": "@algoverse/judge-service",
+  "private": true,
+  "type": "module"
+}
